@@ -13,22 +13,49 @@
 
 开始写方案前先看 [业务原话练习](course/固定材料/业务原话练习.md)。需要快速做原型时，按 [Vibe Coding 与开发验收](course/规范/Agent协作.md) 把本轮要验证的一小段先跑通。
 
-## 启动工程
+## 启动与验证工程
 
-使用 Node.js 24.14 或更新的 24.x，在克隆后的工程目录执行以下命令。
+使用 Node.js **24.14.0 或更新的 24.x**。先在克隆后的工程目录安装锁定依赖并运行基线检查：
 
 ```sh
 npm ci
 npm run check:base
+```
+
+运行服务端基线测试、类型检查和生产构建：
+
+```sh
 npm test
 npm run typecheck
 npm run build
+```
+
+启动本地训练服务：
+
+```sh
 npm run dev
 ```
 
-开发服务启动后，打开 [工单工作台](http://127.0.0.1:4780/vue.html)。起始版本提供 25 条模拟工单、v1 API 和 Vue 入口。
+开发服务启动后可打开：
 
-首次执行浏览器检查前运行 `npx playwright install chromium`。运行浏览器检查时请先停止开发服务。
+- [Vue 工单入口](http://127.0.0.1:4780/vue.html)：确认 Vue 练习入口可用；工单页面按任务逐步实现。
+- [静态练习入口](http://127.0.0.1:4780/)：静态页面入口。
+- [本地 API 健康检查](http://127.0.0.1:4781/api/training/health)：应返回 `mode: local-training-only`。
+
+服务只绑定回环地址，使用固定教学身份和本地模拟数据，不提供真实登录认证，也不能部署为生产服务。结束练习时在运行 `npm run dev` 的终端按 `Ctrl+C`。
+
+首次执行浏览器检查前运行 `npx playwright install chromium`。运行自动浏览器检查前请先停止开发服务，以便检查脚本管理自己的服务进程。
+
+完成 Q01 的独立函数、反例和 `learning/Q01/` 记录后，运行任务检查及交付前验证：
+
+```sh
+npm run check:task -- Q01
+npm test
+npm run test:learner
+npm run typecheck
+npm run build
+npm run check:ui -- Q01
+```
 
 ## 参考资料
 
