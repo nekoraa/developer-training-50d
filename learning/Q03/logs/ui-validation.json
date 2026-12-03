@@ -1,0 +1,766 @@
+{
+  "checkedAt": "2026-12-03T01:28:18.370Z",
+  "viewportResults": [
+    {
+      "width": 320,
+      "view": "list",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "h1": "工单列表",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 6,
+      "firstRow": {
+        "left": 17,
+        "right": 303,
+        "width": 286,
+        "height": 166
+      },
+      "detailTitle": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": {
+        "left": 33,
+        "right": 287,
+        "width": 254,
+        "height": 45
+      },
+      "longTitleClipped": true,
+      "longStatus": {
+        "left": 33,
+        "right": 89,
+        "width": 56,
+        "height": 29
+      },
+      "longAction": {
+        "left": 215,
+        "right": 287,
+        "width": 72,
+        "height": 44
+      },
+      "searchInput": {
+        "left": 33,
+        "right": 287,
+        "width": 254,
+        "height": 48
+      },
+      "statusSelect": {
+        "left": 33,
+        "right": 287,
+        "width": 254,
+        "height": 44
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 320,
+      "view": "form",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "h1": "新建工单",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "firstRow": null,
+      "detailTitle": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": null,
+      "longTitleClipped": null,
+      "longStatus": null,
+      "longAction": null,
+      "searchInput": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "statusSelect": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 320,
+      "view": "detail",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "h1": "工单详情",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "firstRow": null,
+      "detailTitle": {
+        "left": 33,
+        "right": 287,
+        "width": 254,
+        "height": 28
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": null,
+      "longTitleClipped": null,
+      "longStatus": null,
+      "longAction": null,
+      "searchInput": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "statusSelect": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 320,
+      "view": "components",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "h1": "控件与状态",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "firstRow": null,
+      "detailTitle": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": null,
+      "longTitleClipped": null,
+      "longStatus": null,
+      "longAction": null,
+      "searchInput": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "statusSelect": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 390,
+      "view": "list",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "h1": "工单列表",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 6,
+      "firstRow": {
+        "left": 17,
+        "right": 373,
+        "width": 356,
+        "height": 166
+      },
+      "detailTitle": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": {
+        "left": 33,
+        "right": 357,
+        "width": 324,
+        "height": 45
+      },
+      "longTitleClipped": true,
+      "longStatus": {
+        "left": 33,
+        "right": 89,
+        "width": 56,
+        "height": 29
+      },
+      "longAction": {
+        "left": 285,
+        "right": 357,
+        "width": 72,
+        "height": 44
+      },
+      "searchInput": {
+        "left": 33,
+        "right": 357,
+        "width": 324,
+        "height": 48
+      },
+      "statusSelect": {
+        "left": 33,
+        "right": 357,
+        "width": 324,
+        "height": 44
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 390,
+      "view": "form",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "h1": "新建工单",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "firstRow": null,
+      "detailTitle": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": null,
+      "longTitleClipped": null,
+      "longStatus": null,
+      "longAction": null,
+      "searchInput": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "statusSelect": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 390,
+      "view": "detail",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "h1": "工单详情",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "firstRow": null,
+      "detailTitle": {
+        "left": 33,
+        "right": 357,
+        "width": 324,
+        "height": 28
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": null,
+      "longTitleClipped": null,
+      "longStatus": null,
+      "longAction": null,
+      "searchInput": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "statusSelect": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 390,
+      "view": "components",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "h1": "控件与状态",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "firstRow": null,
+      "detailTitle": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": null,
+      "longTitleClipped": null,
+      "longStatus": null,
+      "longAction": null,
+      "searchInput": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "statusSelect": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 768,
+      "view": "list",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "h1": "工单列表",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 6,
+      "firstRow": {
+        "left": 249,
+        "right": 743,
+        "width": 494,
+        "height": 166
+      },
+      "detailTitle": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": {
+        "left": 265,
+        "right": 727,
+        "width": 462,
+        "height": 45
+      },
+      "longTitleClipped": true,
+      "longStatus": {
+        "left": 265,
+        "right": 321,
+        "width": 56,
+        "height": 29
+      },
+      "longAction": {
+        "left": 655,
+        "right": 727,
+        "width": 72,
+        "height": 44
+      },
+      "searchInput": {
+        "left": 269,
+        "right": 547,
+        "width": 278,
+        "height": 48
+      },
+      "statusSelect": {
+        "left": 563,
+        "right": 723,
+        "width": 160,
+        "height": 44
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 768,
+      "view": "form",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "h1": "新建工单",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "firstRow": null,
+      "detailTitle": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": null,
+      "longTitleClipped": null,
+      "longStatus": null,
+      "longAction": null,
+      "searchInput": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "statusSelect": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 768,
+      "view": "detail",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "h1": "工单详情",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "firstRow": null,
+      "detailTitle": {
+        "left": 273,
+        "right": 719,
+        "width": 446,
+        "height": 28
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": null,
+      "longTitleClipped": null,
+      "longStatus": null,
+      "longAction": null,
+      "searchInput": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "statusSelect": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 768,
+      "view": "components",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "h1": "控件与状态",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "firstRow": null,
+      "detailTitle": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": null,
+      "longTitleClipped": null,
+      "longStatus": null,
+      "longAction": null,
+      "searchInput": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "statusSelect": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 1440,
+      "view": "list",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "h1": "工单列表",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 6,
+      "firstRow": {
+        "left": 297,
+        "right": 1367,
+        "width": 1070,
+        "height": 100
+      },
+      "detailTitle": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": {
+        "left": 317,
+        "right": 879,
+        "width": 562,
+        "height": 45
+      },
+      "longTitleClipped": false,
+      "longStatus": {
+        "left": 895,
+        "right": 951,
+        "width": 56,
+        "height": 29
+      },
+      "longAction": {
+        "left": 1267,
+        "right": 1347,
+        "width": 80,
+        "height": 44
+      },
+      "searchInput": {
+        "left": 317,
+        "right": 1171,
+        "width": 854,
+        "height": 48
+      },
+      "statusSelect": {
+        "left": 1187,
+        "right": 1347,
+        "width": 160,
+        "height": 44
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 1440,
+      "view": "form",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "h1": "新建工单",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "firstRow": null,
+      "detailTitle": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": null,
+      "longTitleClipped": null,
+      "longStatus": null,
+      "longAction": null,
+      "searchInput": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "statusSelect": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 1440,
+      "view": "detail",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "h1": "工单详情",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "firstRow": null,
+      "detailTitle": {
+        "left": 477,
+        "right": 1187,
+        "width": 710,
+        "height": 28
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": null,
+      "longTitleClipped": null,
+      "longStatus": null,
+      "longAction": null,
+      "searchInput": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "statusSelect": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    },
+    {
+      "width": 1440,
+      "view": "components",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "h1": "控件与状态",
+      "h1Visible": true,
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "firstRow": null,
+      "detailTitle": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "detailTitleOverflow": false,
+      "detailTextLength": 8,
+      "detailDescriptionOverflow": false,
+      "longTitle": null,
+      "longTitleClipped": null,
+      "longStatus": null,
+      "longAction": null,
+      "searchInput": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "statusSelect": {
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      },
+      "disabledButtons": 2,
+      "disabledInputs": 1
+    }
+  ],
+  "keyboardFocus": {
+    "tag": "BUTTON",
+    "text": "登录页面无法显示",
+    "outlineWidth": "3px",
+    "outlineStyle": "solid"
+  },
+  "formValidation": {
+    "formEmpty": {
+      "titleInvalid": "true",
+      "errors": [
+        "请输入 1 至 60 个字符。",
+        "请输入 1 至 1000 个字符。"
+      ]
+    },
+    "formTooLong": {
+      "titleInvalid": "true",
+      "titleError": "请输入 1 至 60 个字符。"
+    },
+    "formBusy": {
+      "ariaBusy": "true",
+      "disabled": true,
+      "text": "处理中"
+    },
+    "formDone": {
+      "ariaBusy": null,
+      "notice": "原型表单已通过校验；未连接教学接口，没有创建工单。"
+    }
+  },
+  "listFilter": {
+    "searchCount": 1,
+    "statusCount": 2
+  },
+  "longDetail390": {
+    "titleLength": 57,
+    "titleOverflow": false,
+    "descriptionLength": 139,
+    "descriptionOverflow": false
+  },
+  "dialog": {
+    "dialogOpen": true,
+    "dialogClosed": true,
+    "focusReturned": true
+  },
+  "zoom200": {
+    "width": 720,
+    "list": {
+      "innerWidth": 720,
+      "scrollWidth": 720,
+      "newTicketVisible": true
+    },
+    "form": {
+      "submitVisible": true
+    },
+    "detail": {
+      "archiveVisible": true
+    }
+  }
+}

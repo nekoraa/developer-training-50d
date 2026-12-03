@@ -1,0 +1,113 @@
+## node v24.14.0 / npm 11.9.0
+## ui commit 1542b909298b5a849d088c2b401c5a8f96417d7b
+## worktree includes learning/Q03 records
+
+### npm run check:base
+
+> engineering-vibe-training-20@2.0.0 check:base
+> node tools/base-check.mjs
+
+基础检查通过。已核对 Node.js 版本、20 项任务及 151 个文本文件的 UTF-8 编码。
+
+### npm run check:task -- Q03
+
+> engineering-vibe-training-20@2.0.0 check:task
+> node tools/check-task.mjs Q03
+
+基础检查通过。已核对 Node.js 版本、20 项任务及 151 个文本文件的 UTF-8 编码。
+Q01 normalizeDraft：4个固定样本通过；独立完成与理解须现场抽查。
+Q02 parseBranch：8个固定样本通过；独立完成与理解须现场抽查。
+Q03 controlState：3个固定样本通过；独立完成与理解须现场抽查。
+Q03自动覆盖项通过，继续业务／SQL／UI／现场检查。
+
+### npm test
+
+> engineering-vibe-training-20@2.0.0 test
+> node --test tests/infrastructure/*.test.mjs
+
+✔ 健康、身份和来源边界 (116.9942ms)
+✔ 角色范围、分页与未知查询 (43.2358ms)
+✔ 真实创建、重启持久及事件 (31.5902ms)
+✔ 输入校验和Unicode边界不留下无效记录 (66.5009ms)
+✔ 对象与字段权限、分配、旧版本保护 (35.9893ms)
+✔ 同版本并发更新只能成功一次 (26.8527ms)
+✔ 归档权限、版本与不可见范围 (37.4645ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 530.1465
+
+### npm run test:learner
+
+> engineering-vibe-training-20@2.0.0 test:learner
+> node tools/test-learner.mjs
+
+✔ 标题边界按 Unicode 码点计算 (1.8727ms)
+✔ 描述去除首尾空白后仍超过上限时拒绝 (0.19ms)
+✔ 分类必须严格匹配枚举值 (0.2661ms)
+✔ 规范化不修改输入且不返回额外字段 (0.429ms)
+✔ 尾随短横线或空 slug 都视为非法 (1.1619ms)
+✔ slug 只允许小写字母、数字和单个短横线 (0.4644ms)
+✔ kind 大小写与 qNN 位数必须严格匹配 (0.1182ms)
+✔ 不 trim 输入，首尾空白都导致非法 (0.1187ms)
+✔ 合法分支返回大写任务号和原 slug (0.1624ms)
+✔ 非法输入不能作为禁用理由，仍允许修正 (1.2397ms)
+✔ busy 与 disabled 任一为真都禁用控件 (0.1601ms)
+✔ ariaInvalid 始终是字符串而不是布尔值 (0.2458ms)
+✔ 返回对象不带上限之外的字段 (0.1321ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 360.5115
+
+### npm run typecheck
+
+> engineering-vibe-training-20@2.0.0 typecheck
+> vue-tsc --noEmit
+
+
+### npm run build
+
+> engineering-vibe-training-20@2.0.0 build
+> vite build
+
+[36mvite v8.3.8 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 34 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/vue.html                     0.55 kB │ gzip:  0.33 kB
+dist/index.html                   0.69 kB │ gzip:  0.46 kB
+dist/assets/static-qZDIwebh.css   0.09 kB │ gzip:  0.10 kB
+dist/assets/tokens-BzUQgdI4.css   0.65 kB │ gzip:  0.31 kB
+dist/assets/vue-B4vZwecd.css     10.06 kB │ gzip:  2.52 kB
+dist/assets/tokens-CQK5fyWJ.js    0.67 kB │ gzip:  0.38 kB
+dist/assets/vue-CnB0uXM_.js      87.82 kB │ gzip: 33.38 kB
+
+[32m✓ built in 173ms[39m
+
+### npm run test:acceptance -- Q03
+
+> engineering-vibe-training-20@2.0.0 test:acceptance
+> node tools/test-acceptance.mjs Q03
+
+﹣ Q08 创建幂等、规范请求、并发和重启 (0.8315ms) # SKIP
+﹣ Q12 批量版本冲突必须整体回滚 (0.1669ms) # SKIP
+﹣ Q13 游标分页稳定且输入严格校验 (0.0983ms) # SKIP
+﹣ Q16 优先级统计先权限、搜索和状态，再优先级 (0.1184ms) # SKIP
+ℹ tests 4
+ℹ suites 0
+ℹ pass 0
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 4
+ℹ todo 0
+ℹ duration_ms 180.0753
