@@ -1,0 +1,25 @@
+$ npm run typecheck
+
+> engineering-vibe-training-20@2.0.0 typecheck
+> vue-tsc --noEmit
+
+
+$ npm run build
+
+> engineering-vibe-training-20@2.0.0 build
+> vite build
+
+[36mvite v8.3.8 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 36 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/vue.html                      0.55 kB │ gzip:  0.33 kB
+dist/index.html                    0.69 kB │ gzip:  0.46 kB
+dist/assets/static-qZDIwebh.css    0.09 kB │ gzip:  0.10 kB
+dist/assets/tokens-BzUQgdI4.css    0.65 kB │ gzip:  0.31 kB
+dist/assets/vue-bgNovvU4.css      12.73 kB │ gzip:  3.06 kB
+dist/assets/tokens-CQK5fyWJ.js     0.67 kB │ gzip:  0.38 kB
+dist/assets/vue-Bgc-0p-M.js      103.36 kB │ gzip: 38.30 kB
+
+[32m✓ built in 152ms[39m
