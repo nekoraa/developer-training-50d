@@ -1,7 +1,36 @@
-/* Q03按course/规范/UI与交互.md补齐变量；此处仅为起始可读样式。 */
+/* Shared design tokens used by the static and Vue training interfaces. */
 :root {
+  --color-primary: #0f766e;
+  --color-primary-hover: #115e59;
   --color-text: #17212b;
+  --color-muted: #526170;
   --color-surface: #ffffff;
+  --color-background: #f5f7fa;
+  --color-border: #d7dee7;
+  --color-danger: #b42318;
+  --color-danger-hover: #912018;
+  --color-success-bg: #e7f5ec;
+  --color-success-text: #17613a;
+  --color-warning-bg: #fff3d6;
+  --color-warning-text: #7a4c00;
+  --font-body: 16px;
+  --font-title: 24px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --control-height: 44px;
+  color-scheme: light;
   color: var(--color-text);
   background: var(--color-surface);
+  font-family: system-ui, sans-serif;
+  font-size: var(--font-body);
+}
+
+body {
+  background: var(--color-background);
 }
