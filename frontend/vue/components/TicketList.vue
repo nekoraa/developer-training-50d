@@ -5,6 +5,7 @@
  * 四种非就绪状态各自有独立呈现：加载中、无结果、加载失败、就绪。
  * 行内展示的标题是截断后的 title，完整标题通过 title 属性与详情页提供。
  */
+import { nextTick } from 'vue';
 import AppButton from './AppButton.vue';
 import StatusTag from './StatusTag.vue';
 import type { ListPhase } from '../state/types';
@@ -19,14 +20,38 @@ export type ListRow = {
   createdAt: string;
 };
 
-defineProps<{
+const props = defineProps<{
   phase: ListPhase;
   rows: ListRow[];
   errorMessage: string;
   totalLabel: string;
+  /** 已选中的工单 id，由父组件保存 —— 列表自身不持有选择状态 */
+  selectedIds: string[];
 }>();
 
-const emit = defineEmits<{ open: [id: string]; retry: [] }>();
+const emit = defineEmits<{
+  open: [id: string];
+  retry: [];
+  toggle: [id: string];
+}>();
+
+function isSelected(id: string): boolean {
+  return props.selectedIds.includes(id);
+}
+
+/**
+ * 受控复选框。
+ *
+ * 原生 checkbox 在点击时会先把自己的 checked 改掉，而「这一次能不能选中」
+ * 由父组件按选择上限决定。若父组件拒绝了（已达上限），必须把 DOM 的勾选态
+ * 拉回与状态一致 —— 否则会出现「看起来选上了、实际没选」的假成功。
+ */
+async function onToggle(id: string, event: Event) {
+  emit('toggle', id);
+  await nextTick();
+  const input = event.target as HTMLInputElement;
+  input.checked = isSelected(id);
+}
 </script>
 
 <template>
@@ -49,6 +74,14 @@ const emit = defineEmits<{ open: [id: string]; retry: [] }>();
 
     <ul v-else class="list">
       <li v-for="row in rows" :key="row.id" class="list__item">
+        <label class="list__pick">
+          <input
+            type="checkbox"
+            :checked="isSelected(row.id)"
+            :aria-label="`选择工单 ${row.id}`"
+            @change="onToggle(row.id, $event)"
+          />
+        </label>
         <div class="list__body">
           <p class="list__head">
             <span class="list__id">{{ row.id }}</span>
@@ -125,6 +158,23 @@ const emit = defineEmits<{ open: [id: string]; retry: [] }>();
   border: 1px solid var(--color-border);
   border-radius: var(--radius-control);
   background: var(--color-surface);
+}
+
+.list__pick {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: var(--control-height);
+  height: var(--control-height);
+  cursor: pointer;
+}
+
+.list__pick input {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: var(--color-primary);
 }
 
 .list__body {

@@ -26,11 +26,14 @@ import type {
   TicketView,
 } from './state/types';
 import { toCard } from '../../exercises/Q04.ts';
+import { toggleSelection } from '../../exercises/Q05.ts';
 
 type View = 'list' | 'detail' | 'create';
 
 const params = new URLSearchParams(window.location.search);
 const simulateLoadFailure = params.get('simulate') === 'fail';
+/** 数据规模开关：`?count=200` 用于复现「工单增多后列表变慢」并测量开销。 */
+const dataCount = Number(params.get('count')) || undefined;
 const simulateSubmitFailure = params.get('submit') === 'fail';
 const initialView = (
   params.get('view') === 'gallery' ? 'gallery' : 'list'
@@ -49,6 +52,11 @@ const pageSize = ref<PageSize>(5);
 
 // ── 选中与详情 ──
 const selectedId = ref<string | null>(null);
+
+// ── 批量选择：上限与超限提示 ──
+const SELECT_LIMIT = 5;
+const selectedIds = ref<string[]>([]);
+const selectNotice = ref('');
 
 // ── 新建表单 ──
 const formPhase = ref<FormPhase>('editing');
@@ -133,7 +141,10 @@ const totalLabel = computed(() => {
 async function reload() {
   listPhase.value = 'loading';
   listError.value = '';
-  const result = await loadTickets({ simulateFailure: simulateLoadFailure });
+  const result = await loadTickets({
+    simulateFailure: simulateLoadFailure,
+    count: dataCount,
+  });
   if (!result.ok) {
     listPhase.value = 'error';
     listError.value = result.message;
@@ -218,6 +229,42 @@ async function submitDraft(draft: TicketDraft) {
 
 function retry() {
   void reload();
+}
+
+/**
+ * 勾选/取消勾选。选择集合的变化完全交给 toggleSelection 决定，
+ * 页面只负责把结果写回并呈现提示 —— 上限规则只有一处定义。
+ */
+function onToggleSelect(id: string) {
+  const result = toggleSelection(selectedIds.value, id, SELECT_LIMIT);
+  selectedIds.value = result.ids;
+  selectNotice.value =
+    result.reason === 'LIMIT'
+      ? `最多选择 ${SELECT_LIMIT} 项。请先取消一项，或清空选择后重新挑。`
+      : '';
+}
+
+function clearSelection() {
+  selectedIds.value = [];
+  selectNotice.value = '';
+}
+
+/** 批量标记已解决：只改选中的那几条，其余保持原样。 */
+function resolveSelected() {
+  if (selectedIds.value.length === 0) return;
+  const picked = new Set(selectedIds.value);
+  const now = new Date().toISOString();
+  all.value = all.value.map((ticket) =>
+    picked.has(ticket.id)
+      ? {
+          ...ticket,
+          status: 'resolved',
+          updatedAt: now,
+          version: ticket.version + 1,
+        }
+      : ticket,
+  );
+  clearSelection();
 }
 
 function changePageSize(value: string) {
@@ -306,13 +353,39 @@ onMounted(() => {
             </div>
           </section>
 
+          <!-- 批量操作栏：选择上限 5，超限时给出可读提示 -->
+          <section v-if="listPhase === 'ready'" class="batch" aria-label="批量操作">
+            <p class="batch__count">
+              已选 <strong>{{ selectedIds.length }}</strong> / {{ SELECT_LIMIT }} 项
+            </p>
+            <div class="batch__actions">
+              <AppButton
+                label="批量标记已解决"
+                variant="primary"
+                :disabled="selectedIds.length === 0"
+                @click="resolveSelected"
+              />
+              <AppButton
+                label="清空选择"
+                variant="secondary"
+                :disabled="selectedIds.length === 0"
+                @click="clearSelection"
+              />
+            </div>
+            <p v-if="selectNotice" class="batch__notice" role="status">
+              {{ selectNotice }}
+            </p>
+          </section>
+
           <TicketList
             :phase="listPhase"
             :rows="rows"
             :error-message="listError"
             :total-label="totalLabel"
+            :selected-ids="selectedIds"
             @open="openDetail"
             @retry="retry"
+            @toggle="onToggleSelect"
           />
 
           <nav v-if="listPhase === 'ready'" class="pager" aria-label="分页">
@@ -357,6 +430,40 @@ onMounted(() => {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-3);
+}
+
+.batch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin-bottom: var(--space-3);
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+}
+
+.batch__count {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.batch__count strong {
+  color: var(--color-text);
+}
+
+.batch__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-left: auto;
+}
+
+.batch__notice {
+  flex: 1 1 100%;
+  margin: 0;
+  color: var(--color-danger);
 }
 
 .pager {

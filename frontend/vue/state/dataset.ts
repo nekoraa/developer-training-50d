@@ -186,6 +186,12 @@ export type LoadOptions = {
   /** 人为制造失败，用于验证「请求失败」状态。 */
   simulateFailure?: boolean;
   delayMs?: number;
+  /**
+   * 数据规模开关，默认等于 DATASET.length。
+   * 用于复现《界面评审材料》第 5 条「工单增多后列表响应变慢」：
+   * 通过 `?count=200` 把样例数据复制放大，测量查询／DOM 开销的变化。
+   */
+  count?: number;
 };
 
 /**
@@ -194,16 +200,34 @@ export type LoadOptions = {
  * 刻意返回联合类型而不是抛异常：调用方必须显式处理 ok === false 的情况，
  * 这样「请求失败」不会因为忘记 try/catch 而变成白屏。
  */
+
 export async function loadTickets(
   options: LoadOptions = {},
 ): Promise<LoadResult> {
-  const { simulateFailure = false, delayMs = 240 } = options;
+  const { simulateFailure = false, delayMs = 240, count } = options;
   if (delayMs > 0) await wait(delayMs);
   if (simulateFailure) {
     return { ok: false, message: '样例数据加载失败，请重试。' };
   }
+  const target = Math.max(1, Math.min(count ?? DATASET.length, 2000));
   // 返回浅拷贝副本，调用方排序不会影响数据源
-  return { ok: true, tickets: DATASET.map((row) => ({ ...row })) };
+  const tickets: TicketView[] = [];
+  for (let i = 0; i < target; i += 1) {
+    const source = DATASET[i % DATASET.length];
+    // 放大时改写 id 与创建时间，避免 key 重复、排序退化
+    tickets.push(
+      i < DATASET.length
+        ? { ...source }
+        : {
+            ...source,
+            id: `${source.id}-${Math.floor(i / DATASET.length)}`,
+            createdAt: new Date(
+              Date.parse(source.createdAt) - i * 60 * 1000,
+            ).toISOString(),
+          },
+    );
+  }
+  return { ok: true, tickets };
 }
 
 /** 样例数据条数，界面上标注「样例数据」时一并显示。 */
