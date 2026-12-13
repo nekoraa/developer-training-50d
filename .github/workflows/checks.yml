@@ -16,6 +16,10 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: Record checked revision
+        run: |
+          echo "checked commit: ${{ github.sha }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "checked branch: ${{ github.head_ref || github.ref_name }}" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/setup-node@v4
         with:
           node-version: '24.14.0'
