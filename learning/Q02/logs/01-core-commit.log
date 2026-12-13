@@ -1,0 +1,32 @@
+## node v24.14.0 / npm 11.9.0
+## core commit 147703bae56ba2776d172e92bfcc93eb4ba1b65a
+
+### npm run test:core -- Q02
+
+> engineering-vibe-training-20@2.0.0 test:core
+> node tools/test-core.mjs Q02
+
+Q02 parseBranch：8个固定样本通过；独立完成与理解须现场抽查。
+
+### npm run test:learner
+
+> engineering-vibe-training-20@2.0.0 test:learner
+> node tools/test-learner.mjs
+
+✔ 标题边界按 Unicode 码点计算 (1.2704ms)
+✔ 描述去除首尾空白后仍超过上限时拒绝 (0.1529ms)
+✔ 分类必须严格匹配枚举值 (0.1446ms)
+✔ 规范化不修改输入且不返回额外字段 (0.2215ms)
+✔ 尾随短横线或空 slug 都视为非法 (1.2781ms)
+✔ slug 只允许小写字母、数字和单个短横线 (0.4581ms)
+✔ kind 大小写与 qNN 位数必须严格匹配 (0.1315ms)
+✔ 不 trim 输入，首尾空白都导致非法 (0.1139ms)
+✔ 合法分支返回大写任务号和原 slug (0.1562ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 282.496

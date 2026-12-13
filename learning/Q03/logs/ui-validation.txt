@@ -1,0 +1,23 @@
+检查时间：2026-12-03T01:28:18.370Z
+320px list: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=254 列表裁切=true 详情标题溢出=false 状态右=89 操作右=287
+320px form: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=- 列表裁切=null 详情标题溢出=false 状态右=- 操作右=-
+320px detail: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=- 列表裁切=null 详情标题溢出=false 状态右=- 操作右=-
+320px components: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=- 列表裁切=null 详情标题溢出=false 状态右=- 操作右=-
+390px list: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=324 列表裁切=true 详情标题溢出=false 状态右=89 操作右=357
+390px form: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=- 列表裁切=null 详情标题溢出=false 状态右=- 操作右=-
+390px detail: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=- 列表裁切=null 详情标题溢出=false 状态右=- 操作右=-
+390px components: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=- 列表裁切=null 详情标题溢出=false 状态右=- 操作右=-
+768px list: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=462 列表裁切=true 详情标题溢出=false 状态右=321 操作右=727
+768px form: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=- 列表裁切=null 详情标题溢出=false 状态右=- 操作右=-
+768px detail: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=- 列表裁切=null 详情标题溢出=false 状态右=- 操作右=-
+768px components: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=- 列表裁切=null 详情标题溢出=false 状态右=- 操作右=-
+1440px list: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=562 列表裁切=false 详情标题溢出=false 状态右=951 操作右=1347
+1440px form: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=- 列表裁切=null 详情标题溢出=false 状态右=- 操作右=-
+1440px detail: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=- 列表裁切=null 详情标题溢出=false 状态右=- 操作右=-
+1440px components: h1=true 横向溢出=0 最小按钮高度=44 小按钮=0 长标题宽=- 列表裁切=null 详情标题溢出=false 状态右=- 操作右=-
+键盘焦点：{"tag":"BUTTON","text":"登录页面无法显示","outlineWidth":"3px","outlineStyle":"solid"}
+表单校验：{"formEmpty":{"titleInvalid":"true","errors":["请输入 1 至 60 个字符。","请输入 1 至 1000 个字符。"]},"formTooLong":{"titleInvalid":"true","titleError":"请输入 1 至 60 个字符。"},"formBusy":{"ariaBusy":"true","disabled":true,"text":"处理中"},"formDone":{"ariaBusy":null,"notice":"原型表单已通过校验；未连接教学接口，没有创建工单。"}}
+列表筛选：{"searchCount":1,"statusCount":2}
+长标题详情：{"titleLength":57,"titleOverflow":false,"descriptionLength":139,"descriptionOverflow":false}
+弹窗：{"dialogOpen":true,"dialogClosed":true,"focusReturned":true}
+200% 等效宽度：{"width":720,"list":{"innerWidth":720,"scrollWidth":720,"newTicketVisible":true},"form":{"submitVisible":true},"detail":{"archiveVisible":true}}

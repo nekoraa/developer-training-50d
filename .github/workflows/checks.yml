@@ -16,6 +16,14 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: Record revision
+        env:
+          HEAD_REF: ${{ github.head_ref || github.ref_name }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          echo "### 检查记录" >> "$GITHUB_STEP_SUMMARY"
+          echo "- 源分支：\`$HEAD_REF\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- 完整提交：\`$HEAD_SHA\`" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/setup-node@v4
         with:
           node-version: '24.14.0'

@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-04T07:42:05.682Z",
+  "state": {
+    "url": "http://127.0.0.1:4780/vue.html?view=detail&id=TCK-0021",
+    "heading": "工单详情",
+    "notice": "工单 TCK-0021 已创建（样例数据，刷新后恢复）。",
+    "formTitle": null,
+    "submitError": []
+  }
+}

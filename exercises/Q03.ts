@@ -6,5 +6,9 @@ export function controlState(input: {
   busy: boolean;
   invalid: boolean;
 }): { disabled: boolean; ariaInvalid: string; label: string } {
-  throw new Error('Q03 尚未实现');
+  return {
+    disabled: input.disabled || input.busy,
+    ariaInvalid: input.invalid ? 'true' : 'false',
+    label: input.busy ? '处理中' : '保存',
+  };
 }

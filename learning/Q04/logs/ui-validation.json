@@ -1,0 +1,777 @@
+{
+  "checkedAt": "2026-12-04T07:48:27.345Z",
+  "viewportResults": [
+    {
+      "width": 320,
+      "view": "list",
+      "innerWidth": 320,
+      "innerHeight": 900,
+      "scrollWidth": 320,
+      "h1": "工单列表",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 5,
+      "title": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null,
+      "actionBar": null,
+      "mobileNav": {
+        "top": 839,
+        "bottom": 900,
+        "left": 0,
+        "right": 320,
+        "width": 320,
+        "height": 61
+      }
+    },
+    {
+      "width": 320,
+      "view": "form",
+      "innerWidth": 320,
+      "innerHeight": 900,
+      "scrollWidth": 320,
+      "h1": "新建工单",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null,
+      "actionBar": {
+        "top": 774,
+        "bottom": 839,
+        "left": 0,
+        "right": 320,
+        "width": 320,
+        "height": 65
+      },
+      "mobileNav": {
+        "top": 839,
+        "bottom": 900,
+        "left": 0,
+        "right": 320,
+        "width": 320,
+        "height": 61
+      }
+    },
+    {
+      "width": 320,
+      "view": "detail",
+      "innerWidth": 320,
+      "innerHeight": 900,
+      "scrollWidth": 320,
+      "h1": "工单详情",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": "资料更新后在窄屏打开详情时标题被截断同时状态标签换行导致阅读工单内容时需要反复上下滚动希望协助确认显示方式是否正常请处理",
+      "titleLength": 60,
+      "titleOverflow": false,
+      "descriptionLength": 54,
+      "descriptionOverflow": false,
+      "actionBar": {
+        "top": 774,
+        "bottom": 839,
+        "left": 0,
+        "right": 320,
+        "width": 320,
+        "height": 65
+      },
+      "mobileNav": {
+        "top": 839,
+        "bottom": 900,
+        "left": 0,
+        "right": 320,
+        "width": 320,
+        "height": 61
+      }
+    },
+    {
+      "width": 320,
+      "view": "components",
+      "innerWidth": 320,
+      "innerHeight": 900,
+      "scrollWidth": 320,
+      "h1": "控件参考",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null,
+      "actionBar": null,
+      "mobileNav": {
+        "top": 839,
+        "bottom": 900,
+        "left": 0,
+        "right": 320,
+        "width": 320,
+        "height": 61
+      }
+    },
+    {
+      "width": 390,
+      "view": "list",
+      "innerWidth": 390,
+      "innerHeight": 900,
+      "scrollWidth": 390,
+      "h1": "工单列表",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 5,
+      "title": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null,
+      "actionBar": null,
+      "mobileNav": {
+        "top": 839,
+        "bottom": 900,
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "height": 61
+      }
+    },
+    {
+      "width": 390,
+      "view": "form",
+      "innerWidth": 390,
+      "innerHeight": 900,
+      "scrollWidth": 390,
+      "h1": "新建工单",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null,
+      "actionBar": {
+        "top": 774,
+        "bottom": 839,
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "height": 65
+      },
+      "mobileNav": {
+        "top": 839,
+        "bottom": 900,
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "height": 61
+      }
+    },
+    {
+      "width": 390,
+      "view": "detail",
+      "innerWidth": 390,
+      "innerHeight": 900,
+      "scrollWidth": 390,
+      "h1": "工单详情",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": "资料更新后在窄屏打开详情时标题被截断同时状态标签换行导致阅读工单内容时需要反复上下滚动希望协助确认显示方式是否正常请处理",
+      "titleLength": 60,
+      "titleOverflow": false,
+      "descriptionLength": 54,
+      "descriptionOverflow": false,
+      "actionBar": {
+        "top": 774,
+        "bottom": 839,
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "height": 65
+      },
+      "mobileNav": {
+        "top": 839,
+        "bottom": 900,
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "height": 61
+      }
+    },
+    {
+      "width": 390,
+      "view": "components",
+      "innerWidth": 390,
+      "innerHeight": 900,
+      "scrollWidth": 390,
+      "h1": "控件参考",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null,
+      "actionBar": null,
+      "mobileNav": {
+        "top": 839,
+        "bottom": 900,
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "height": 61
+      }
+    },
+    {
+      "width": 768,
+      "view": "list",
+      "innerWidth": 768,
+      "innerHeight": 900,
+      "scrollWidth": 768,
+      "h1": "工单列表",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 5,
+      "title": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null,
+      "actionBar": null,
+      "mobileNav": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 768,
+      "view": "form",
+      "innerWidth": 768,
+      "innerHeight": 900,
+      "scrollWidth": 768,
+      "h1": "新建工单",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null,
+      "actionBar": {
+        "top": 807,
+        "bottom": 851,
+        "left": 273,
+        "right": 719,
+        "width": 446,
+        "height": 44
+      },
+      "mobileNav": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 768,
+      "view": "detail",
+      "innerWidth": 768,
+      "innerHeight": 900,
+      "scrollWidth": 768,
+      "h1": "工单详情",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": "资料更新后在窄屏打开详情时标题被截断同时状态标签换行导致阅读工单内容时需要反复上下滚动希望协助确认显示方式是否正常请处理",
+      "titleLength": 60,
+      "titleOverflow": false,
+      "descriptionLength": 54,
+      "descriptionOverflow": false,
+      "actionBar": {
+        "top": 769,
+        "bottom": 813,
+        "left": 248,
+        "right": 744,
+        "width": 496,
+        "height": 44
+      },
+      "mobileNav": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 768,
+      "view": "components",
+      "innerWidth": 768,
+      "innerHeight": 900,
+      "scrollWidth": 768,
+      "h1": "控件参考",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null,
+      "actionBar": null,
+      "mobileNav": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 1440,
+      "view": "list",
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollWidth": 1440,
+      "h1": "工单列表",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 5,
+      "title": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null,
+      "actionBar": null,
+      "mobileNav": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 1440,
+      "view": "form",
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollWidth": 1440,
+      "h1": "新建工单",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null,
+      "actionBar": {
+        "top": 807,
+        "bottom": 851,
+        "left": 537,
+        "right": 1127,
+        "width": 590,
+        "height": 44
+      },
+      "mobileNav": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 1440,
+      "view": "detail",
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollWidth": 1440,
+      "h1": "工单详情",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": "资料更新后在窄屏打开详情时标题被截断同时状态标签换行导致阅读工单内容时需要反复上下滚动希望协助确认显示方式是否正常请处理",
+      "titleLength": 60,
+      "titleOverflow": false,
+      "descriptionLength": 54,
+      "descriptionOverflow": false,
+      "actionBar": {
+        "top": 741,
+        "bottom": 785,
+        "left": 452,
+        "right": 1212,
+        "width": 760,
+        "height": 44
+      },
+      "mobileNav": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "width": 1440,
+      "view": "components",
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollWidth": 1440,
+      "h1": "控件参考",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null,
+      "actionBar": null,
+      "mobileNav": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "loading": {
+    "width": 390,
+    "view": "list-loading",
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "scrollWidth": 390,
+    "h1": "正在加载工单",
+    "minButtonHeight": 44,
+    "smallButtons": [],
+    "rowCount": 0,
+    "title": null,
+    "titleLength": null,
+    "titleOverflow": null,
+    "descriptionLength": null,
+    "descriptionOverflow": null,
+    "actionBar": null,
+    "mobileNav": {
+      "top": 783,
+      "bottom": 844,
+      "left": 0,
+      "right": 390,
+      "width": 390,
+      "height": 61
+    }
+  },
+  "loadFailure": {
+    "heading": "工单加载失败",
+    "alert": "工单加载失败 样例数据没有加载成功。可以重试，或返回列表重新开始。 返回列表 重试"
+  },
+  "retryRecovered": true,
+  "emptyState": {
+    "text": "没有符合条件的工单可以更换搜索词或状态筛选后重试。清除筛选",
+    "rows": 0
+  },
+  "listFilters": {
+    "firstPage": {
+      "rows": 5,
+      "footer": "共 20 条 · 第 1 / 4 页  每页 5 条10 条20 条 上一页  下一页"
+    },
+    "secondPage": {
+      "rows": 5,
+      "footer": "共 20 条 · 第 2 / 4 页  每页 5 条10 条20 条 上一页  下一页",
+      "firstTitle": "设备重新绑定后状态没有同步"
+    },
+    "search": {
+      "rows": 1,
+      "footer": "共 1 条 · 第 1 / 1 页  每页 5 条10 条20 条 上一页  下一页",
+      "url": "http://127.0.0.1:4780/vue.html?q=TCK-0018"
+    },
+    "searchTitle": "资料更新后在窄屏打开详情时标题被截断同时状…",
+    "status": {
+      "rows": 5,
+      "footer": "共 6 条 · 第 1 / 2 页  每页 5 条10 条20 条 上一页  下一页",
+      "tags": [
+        "已解决",
+        "已解决",
+        "已解决",
+        "已解决",
+        "已解决"
+      ]
+    }
+  },
+  "longContent": {
+    "listLongTitle": {
+      "text": "资料更新后在窄屏打开详情时标题被截断同时状…",
+      "length": 22,
+      "clipped": false,
+      "titleAttrLength": 60
+    },
+    "longDetail390": {
+      "width": 390,
+      "view": "detail-0018",
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "scrollWidth": 390,
+      "h1": "工单详情",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": "资料更新后在窄屏打开详情时标题被截断同时状态标签换行导致阅读工单内容时需要反复上下滚动希望协助确认显示方式是否正常请处理",
+      "titleLength": 60,
+      "titleOverflow": false,
+      "descriptionLength": 54,
+      "descriptionOverflow": false,
+      "actionBar": {
+        "top": 718,
+        "bottom": 783,
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "height": 65
+      },
+      "mobileNav": {
+        "top": 783,
+        "bottom": 844,
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "height": 61
+      }
+    },
+    "longDetailUrl": "http://127.0.0.1:4780/vue.html?view=detail&id=TCK-0018&q=TCK-0018",
+    "reloadKeptDetail": {
+      "url": "http://127.0.0.1:4780/vue.html?view=detail&id=TCK-0018&q=TCK-0018",
+      "titleLength": 60
+    },
+    "englishDetail": {
+      "width": 1440,
+      "view": "detail-0019",
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollWidth": 1440,
+      "h1": "工单详情",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": "PaymentGatewayTimeoutErrorWhenSubmittingRefundRequestPleaseRetryLater",
+      "titleLength": 69,
+      "titleOverflow": false,
+      "descriptionLength": 39,
+      "descriptionOverflow": false,
+      "actionBar": {
+        "top": 716,
+        "bottom": 760,
+        "left": 452,
+        "right": 1212,
+        "width": 760,
+        "height": 44
+      },
+      "mobileNav": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    "longDescription390": {
+      "width": 390,
+      "view": "detail-0020",
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "scrollWidth": 390,
+      "h1": "工单详情",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": "长描述工单的详情阅读检查",
+      "titleLength": 12,
+      "titleOverflow": false,
+      "descriptionLength": 1000,
+      "descriptionOverflow": false,
+      "actionBar": {
+        "top": 718,
+        "bottom": 783,
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "height": 65
+      },
+      "mobileNav": {
+        "top": 783,
+        "bottom": 844,
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "height": 61
+      }
+    },
+    "longDescription1440": {
+      "width": 1440,
+      "view": "detail-0020",
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "scrollWidth": 1440,
+      "h1": "工单详情",
+      "minButtonHeight": 44,
+      "smallButtons": [],
+      "rowCount": 0,
+      "title": "长描述工单的详情阅读检查",
+      "titleLength": 12,
+      "titleOverflow": false,
+      "descriptionLength": 1000,
+      "descriptionOverflow": false,
+      "actionBar": {
+        "top": 832,
+        "bottom": 876,
+        "left": 452,
+        "right": 1212,
+        "width": 760,
+        "height": 44
+      },
+      "mobileNav": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "sorting": {
+    "deepLinkSorted": {
+      "url": "http://127.0.0.1:4780/vue.html?view=detail&id=TCK-0018&sort=id_asc&size=10",
+      "titleLength": 60,
+      "hasId": true
+    },
+    "sortedList": {
+      "rowId": "TCK-0018",
+      "url": "http://127.0.0.1:4780/vue.html?q=TCK-0018&sort=id_asc&size=10"
+    },
+    "sortedDetailId": true
+  },
+  "mobileActions": {
+    "bar": {
+      "top": 718,
+      "bottom": 783,
+      "left": 0,
+      "right": 390
+    },
+    "navTop": 783,
+    "buttons": [
+      {
+        "text": "返回列表",
+        "top": 729,
+        "bottom": 773,
+        "left": 16,
+        "right": 189
+      },
+      {
+        "text": "新建工单",
+        "top": 729,
+        "bottom": 773,
+        "left": 201,
+        "right": 374
+      }
+    ],
+    "withinViewport": true,
+    "noOverlap": true
+  },
+  "missingStates": {
+    "missingId": {
+      "heading": "工单详情",
+      "text": "缺少工单编号请从列表选择一条工单，或使用带编号的链接打开。 返回列表"
+    },
+    "missingTicket": {
+      "heading": "工单详情",
+      "text": "未找到工单 TCK-9999这条记录不存在，可能已经归档或链接有误。 返回列表"
+    }
+  },
+  "form": {
+    "formEmpty": {
+      "titleInvalid": "true",
+      "describedby": "ticket-title-input-error",
+      "errors": [
+        "请输入标题。",
+        "请输入问题描述。"
+      ],
+      "errorInSameField": true,
+      "errorBelowInput": true
+    },
+    "formTooLong": {
+      "titleError": "标题最多 60 个字符。"
+    },
+    "formFailed": {
+      "url": "http://127.0.0.1:4780/vue.html?view=form",
+      "heading": "新建工单",
+      "titleValue": "提交失败后保留输入",
+      "descriptionValue": "用于检查标题超长时的字段反馈。",
+      "alert": [
+        "提交失败，请检查网络后重试。已填写的内容仍然保留。"
+      ],
+      "submitDisabled": false
+    },
+    "formBusy": {
+      "ariaBusy": "true",
+      "disabled": true,
+      "text": "处理中"
+    },
+    "formSuccess": {
+      "url": "http://127.0.0.1:4780/vue.html?view=detail&id=TCK-0021",
+      "heading": "工单详情",
+      "notice": "工单 TCK-0021 已创建（样例数据，刷新后恢复）。",
+      "title": "提交失败后保留输入"
+    }
+  },
+  "keyboardFocus": {
+    "tag": "INPUT",
+    "text": "",
+    "outlineWidth": "3px",
+    "outlineStyle": "solid"
+  },
+  "keyboardOpened": true,
+  "dialog": {
+    "dialogOpen": true,
+    "dialogClosed": true,
+    "focusReturned": true
+  },
+  "zoom200": {
+    "width": 720,
+    "list": {
+      "innerWidth": 720,
+      "scrollWidth": 720,
+      "newTicketVisible": true
+    },
+    "form": {
+      "submitVisible": true,
+      "inViewport": true
+    },
+    "detail": {
+      "actionButtons": 2,
+      "withinViewport": true
+    }
+  }
+}

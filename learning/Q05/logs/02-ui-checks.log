@@ -1,0 +1,53 @@
+$ npm run typecheck
+
+> engineering-vibe-training-20@2.0.0 typecheck
+> vue-tsc --noEmit
+
+
+$ npm run build
+
+> engineering-vibe-training-20@2.0.0 build
+> vite build
+
+[36mvite v8.3.8 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 36 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/vue.html                      0.55 kB │ gzip:  0.33 kB
+dist/index.html                    0.69 kB │ gzip:  0.46 kB
+dist/assets/static-qZDIwebh.css    0.09 kB │ gzip:  0.10 kB
+dist/assets/tokens-BzUQgdI4.css    0.65 kB │ gzip:  0.31 kB
+dist/assets/vue-CqoBD1b-.css      13.34 kB │ gzip:  3.17 kB
+dist/assets/tokens-CQK5fyWJ.js     0.67 kB │ gzip:  0.38 kB
+dist/assets/vue-FKjeOnWu.js      103.63 kB │ gzip: 38.36 kB
+
+[32m✓ built in 248ms[39m
+
+$ node learning/Q05/validate-ui.mjs
+检查时间：2026-12-13T08:06:07.613Z
+320px list: h1=工单列表 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=10 可Tab=5 样例说明=- 标题长度=- 描述长度=-
+320px form: h1=新建工单 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=0 可Tab=0 样例说明=- 标题长度=- 描述长度=-
+320px detail: h1=工单详情 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=0 可Tab=0 样例说明=有 标题长度=60 描述长度=54
+320px components: h1=控件参考 横向溢出=0 最小按钮高度=44 圆角=8px 小按钮=0 行内按钮=0 可Tab=0 样例说明=- 标题长度=- 描述长度=-
+390px list: h1=工单列表 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=10 可Tab=5 样例说明=- 标题长度=- 描述长度=-
+390px form: h1=新建工单 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=0 可Tab=0 样例说明=- 标题长度=- 描述长度=-
+390px detail: h1=工单详情 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=0 可Tab=0 样例说明=有 标题长度=60 描述长度=54
+390px components: h1=控件参考 横向溢出=0 最小按钮高度=44 圆角=8px 小按钮=0 行内按钮=0 可Tab=0 样例说明=- 标题长度=- 描述长度=-
+768px list: h1=工单列表 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=10 可Tab=5 样例说明=- 标题长度=- 描述长度=-
+768px form: h1=新建工单 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=0 可Tab=0 样例说明=- 标题长度=- 描述长度=-
+768px detail: h1=工单详情 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=0 可Tab=0 样例说明=有 标题长度=60 描述长度=54
+768px components: h1=控件参考 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=0 可Tab=0 样例说明=- 标题长度=- 描述长度=-
+1440px list: h1=工单列表 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=10 可Tab=5 样例说明=- 标题长度=- 描述长度=-
+1440px form: h1=新建工单 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=0 可Tab=0 样例说明=- 标题长度=- 描述长度=-
+1440px detail: h1=工单详情 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=0 可Tab=0 样例说明=有 标题长度=60 描述长度=54
+1440px components: h1=控件参考 横向溢出=0 最小按钮高度=44 圆角=0px/8px 小按钮=0 行内按钮=0 可Tab=0 样例说明=- 标题长度=- 描述长度=-
+详情直开：{"hasSampleText":true,"note":"样例数据 · 不连接教学接口，刷新后恢复初始记录。","titleLength":60}
+加载失败：{"text":"工单加载失败 样例数据没有加载成功，请检查后重试。  重试","actions":["重试"],"rows":0}；重试后 {"heading":"工单列表","rows":5}
+320 无结果：{"quickClear":{"top":194,"bottom":238,"visible":true},"emptyButtonTop":795,"viewport":700}
+320 分页：{"footerHeight":109,"paginationHeight":44,"buttonRows":1,"labels":["上一页","下一页"]}
+键盘：{"rowCount":5,"buttonsPerRow":[2,2,2,2,2],"tabbablePerRow":[1,1,1,1,1]}；顺序 [{"tag":"BUTTON","text":"＋ 新建工单","outline":"3px"},{"tag":"BUTTON","text":"重新加载","outline":"3px"},{"tag":"BUTTON","text":"演示请求失败","outline":"3px"},{"tag":"INPUT","text":"","outline":"3px"},{"tag":"SELECT","text":"全部状态待处理处理中已解决","outline":"3px"},{"tag":"SELECT","text":"最近更新编号升序","outline":"3px"},{"tag":"BUTTON","text":"登录页面一直转圈无法进入","outline":"3px"},{"tag":"BUTTON","text":"账单中的服务数量与后台记录不一致","outline":"3px"},{"tag":"BUTTON","text":"修改开票信息后仍显示旧抬头","outline":"3px"},{"tag":"BUTTON","text":"批量导出时希望固定字段顺序","outline":"3px"}]；Enter=true
+表单：{"formEmpty":{"titleInvalid":"true","errors":["请输入标题。","请输入问题描述。"],"inField":true},"formTooLong":{"titleError":"标题最多 60 个字符。"},"formFailed":{"url":"http://127.0.0.1:4780/vue.html?view=form","titleValue":"验收提交失败","descriptionValue":"检查标题超长时的反馈。","alert":["提交失败，请检查网络后重试。已填写的内容仍然保留。"],"disabled":false},"formBusy":{"ariaBusy":"true","disabled":true,"text":"处理中"},"formSuccess":{"url":"http://127.0.0.1:4780/vue.html?view=detail&id=TCK-0021","notice":"工单 TCK-0021 已创建（样例数据，刷新后恢复）。","title":"验收提交失败"}}
+手机操作条：{"barTop":718,"barBottom":783,"navTop":783,"withinViewport":true,"noOverlap":true}
+弹窗：{"dialogOpen":true,"closed":true,"focusReturned":true}
+200% 等效宽度：{"width":720,"list":{"scrollWidth":720,"innerWidth":720,"newTicketVisible":true},"form":{"visible":true,"inViewport":true},"detail":{"count":2,"withinViewport":true}}

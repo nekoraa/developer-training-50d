@@ -1,0 +1,75 @@
+{
+  "detailDirect": {
+    "hasSampleText": false,
+    "heading": "工单详情"
+  },
+  "loadFailureReturn": {
+    "heading": "工单加载失败",
+    "rows": 0
+  },
+  "pagination320": {
+    "footerHeight": 161,
+    "paginationHeight": 96,
+    "rows": 2,
+    "nextTop": 543,
+    "prevTop": 491
+  },
+  "empty320": {
+    "buttonTop": 608,
+    "buttonBottom": 652,
+    "scrollY": 231
+  },
+  "keyboard": {
+    "sequence": [
+      {
+        "tag": "BUTTON",
+        "text": "＋ 新建工单"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "重新加载"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "演示请求失败"
+      },
+      {
+        "tag": "INPUT",
+        "text": ""
+      },
+      {
+        "tag": "SELECT",
+        "text": "全部状态待处理处理中已解决"
+      },
+      {
+        "tag": "SELECT",
+        "text": "最近更新编号升序"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "登录页面一直转圈无法进入"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "查看›"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "账单中的服务数量与后台记录不一致"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "查看›"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "修改开票信息后仍显示旧抬头"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "查看›"
+      }
+    ],
+    "rowButtonCount": 10
+  }
+}

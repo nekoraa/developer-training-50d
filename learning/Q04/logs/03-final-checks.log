@@ -1,0 +1,143 @@
+$ npm run check:base
+
+> engineering-vibe-training-20@2.0.0 check:base
+> node tools/base-check.mjs
+
+基础检查通过。已核对 Node.js 版本、20 项任务及 161 个文本文件的 UTF-8 编码。
+
+$ npm run check:task -- Q04
+
+> engineering-vibe-training-20@2.0.0 check:task
+> node tools/check-task.mjs Q04
+
+基础检查通过。已核对 Node.js 版本、20 项任务及 161 个文本文件的 UTF-8 编码。
+Q01 normalizeDraft：4个固定样本通过；独立完成与理解须现场抽查。
+Q02 parseBranch：8个固定样本通过；独立完成与理解须现场抽查。
+Q03 controlState：3个固定样本通过；独立完成与理解须现场抽查。
+Q04 toCard：3个固定样本通过；独立完成与理解须现场抽查。
+Q04自动覆盖项通过，继续业务／SQL／UI／现场检查。
+
+$ npm test
+
+> engineering-vibe-training-20@2.0.0 test
+> node --test tests/infrastructure/*.test.mjs
+
+✔ 健康、身份和来源边界 (57.4397ms)
+✔ 角色范围、分页与未知查询 (37.128ms)
+✔ 真实创建、重启持久及事件 (28.0533ms)
+✔ 输入校验和Unicode边界不留下无效记录 (29.6658ms)
+✔ 对象与字段权限、分配、旧版本保护 (34.2939ms)
+✔ 同版本并发更新只能成功一次 (25.4515ms)
+✔ 归档权限、版本与不可见范围 (36.1787ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 399.7785
+
+$ npm run test:core -- Q04
+
+> engineering-vibe-training-20@2.0.0 test:core
+> node tools/test-core.mjs Q04
+
+Q04 toCard：3个固定样本通过；独立完成与理解须现场抽查。
+
+$ npm run test:learner
+
+> engineering-vibe-training-20@2.0.0 test:learner
+> node tools/test-learner.mjs
+
+✔ 标题边界按 Unicode 码点计算 (1.2272ms)
+✔ 描述去除首尾空白后仍超过上限时拒绝 (0.1566ms)
+✔ 分类必须严格匹配枚举值 (0.1413ms)
+✔ 规范化不修改输入且不返回额外字段 (0.1789ms)
+✔ 尾随短横线或空 slug 都视为非法 (0.9966ms)
+✔ slug 只允许小写字母、数字和单个短横线 (0.4441ms)
+✔ kind 大小写与 qNN 位数必须严格匹配 (0.1067ms)
+✔ 不 trim 输入，首尾空白都导致非法 (0.1065ms)
+✔ 合法分支返回大写任务号和原 slug (0.1272ms)
+✔ 非法输入不能作为禁用理由，仍允许修正 (1.1241ms)
+✔ busy 与 disabled 任一为真都禁用控件 (0.1466ms)
+✔ ariaInvalid 始终是字符串而不是布尔值 (0.1897ms)
+✔ 返回对象不带上限之外的字段 (0.1107ms)
+✔ 22 码点原样保留，23 码点才截断 (1.6867ms)
+✔ 按 Unicode 码点计数，不把代理对拆成两半 (0.2081ms)
+✔ 空标题和未知状态保留 id，状态回退为未知状态 (0.1189ms)
+✔ 三种已知状态映射正确且不修改输入对象 (0.1835ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 336.3255
+
+$ npm run typecheck
+
+> engineering-vibe-training-20@2.0.0 typecheck
+> vue-tsc --noEmit
+
+
+$ npm run build
+
+> engineering-vibe-training-20@2.0.0 build
+> vite build
+
+[36mvite v8.3.8 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 36 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/vue.html                      0.55 kB │ gzip:  0.33 kB
+dist/index.html                    0.69 kB │ gzip:  0.46 kB
+dist/assets/static-qZDIwebh.css    0.09 kB │ gzip:  0.10 kB
+dist/assets/tokens-BzUQgdI4.css    0.65 kB │ gzip:  0.31 kB
+dist/assets/vue-bgNovvU4.css      12.73 kB │ gzip:  3.06 kB
+dist/assets/tokens-CQK5fyWJ.js     0.67 kB │ gzip:  0.38 kB
+dist/assets/vue-Bgc-0p-M.js      103.36 kB │ gzip: 38.30 kB
+
+[32m✓ built in 150ms[39m
+
+$ npm run test:acceptance -- Q04
+
+> engineering-vibe-training-20@2.0.0 test:acceptance
+> node tools/test-acceptance.mjs Q04
+
+﹣ Q08 创建幂等、规范请求、并发和重启 (0.5987ms) # SKIP
+﹣ Q12 批量版本冲突必须整体回滚 (0.0836ms) # SKIP
+﹣ Q13 游标分页稳定且输入严格校验 (0.0656ms) # SKIP
+﹣ Q16 优先级统计先权限、搜索和状态，再优先级 (0.071ms) # SKIP
+ℹ tests 4
+ℹ suites 0
+ℹ pass 0
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 4
+ℹ todo 0
+ℹ duration_ms 155.2745
+
+$ npm run check:ui -- Q04
+
+> engineering-vibe-training-20@2.0.0 check:ui
+> node tools/run-ui.mjs Q04
+
+
+Running 10 tests using 1 worker
+
+  ok  1 tests\browser\workbench.spec.ts:4:5 › 入口 / 320px (749ms)
+  ok  2 tests\browser\workbench.spec.ts:4:5 › 入口 /vue.html 320px (455ms)
+  ok  3 tests\browser\workbench.spec.ts:4:5 › 入口 / 390px (256ms)
+  ok  4 tests\browser\workbench.spec.ts:4:5 › 入口 /vue.html 390px (367ms)
+  ok  5 tests\browser\workbench.spec.ts:4:5 › 入口 / 768px (253ms)
+  ok  6 tests\browser\workbench.spec.ts:4:5 › 入口 /vue.html 768px (396ms)
+  ok  7 tests\browser\workbench.spec.ts:4:5 › 入口 / 1440px (280ms)
+  ok  8 tests\browser\workbench.spec.ts:4:5 › 入口 /vue.html 1440px (385ms)
+  -   9 tests\browser\workbench.spec.ts:20:1 › 真实创建、搜索与刷新
+  -  10 tests\browser\workbench.spec.ts:49:1 › 优先级URL与计数
+
+  2 skipped
+  8 passed (5.7s)
