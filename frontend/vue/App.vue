@@ -409,10 +409,9 @@ onMounted(() => {
         >
           <h1>工单加载失败</h1>
           <p class="muted">
-            样例数据没有加载成功。可以重试，或返回列表重新开始。
+            样例数据没有加载成功，请检查后重试。
           </p>
           <div class="ui-actions state-panel__actions">
-            <BaseButton @click="go('list')">返回列表</BaseButton>
             <BaseButton variant="primary" @click="reloadTickets">
               重试
             </BaseButton>
@@ -427,13 +426,22 @@ onMounted(() => {
                 <h1 id="list-title">工单列表</h1>
                 <p class="muted">查看、搜索和跟进你的问题</p>
               </div>
-              <BaseButton
-                variant="primary"
-                data-testid="new-ticket"
-                @click="go('form')"
-              >
-                ＋ 新建工单
-              </BaseButton>
+              <div class="page-heading__actions">
+                <BaseButton
+                  v-if="filteredTickets.length === 0"
+                  variant="quiet"
+                  @click="clearFilters"
+                >
+                  清除筛选
+                </BaseButton>
+                <BaseButton
+                  variant="primary"
+                  data-testid="new-ticket"
+                  @click="go('form')"
+                >
+                  ＋ 新建工单
+                </BaseButton>
+              </div>
             </div>
 
             <div class="sample-banner">
@@ -524,11 +532,12 @@ onMounted(() => {
                 </span>
                 <div class="pagination">
                   <label class="page-size" for="page-size">
-                    每页
+                    <span class="page-size__label">每页</span>
                     <BaseSelect
                       id="page-size"
                       :model-value="pageSize"
                       :options="PAGE_SIZE_OPTIONS"
+                      aria-label="每页条数"
                       @update:model-value="setPageSize"
                     />
                   </label>
@@ -664,6 +673,9 @@ onMounted(() => {
                   ← 返回列表
                 </button>
                 <h1 id="detail-title">工单详情</h1>
+                <p class="muted sample-note">
+                  样例数据 · 不连接教学接口，刷新后恢复初始记录。
+                </p>
               </div>
             </div>
 

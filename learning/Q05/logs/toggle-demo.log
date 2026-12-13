@@ -1,0 +1,71 @@
+$ node learning/Q05/demo-toggle.mjs 2 a,b c
+{
+  "input": {
+    "ids": [
+      "a",
+      "b"
+    ],
+    "clicked": "c",
+    "limit": 2
+  },
+  "result": {
+    "ids": [
+      "a",
+      "b"
+    ],
+    "reason": "LIMIT"
+  }
+}
+
+$ node learning/Q05/demo-toggle.mjs 2 a,b b
+{
+  "input": {
+    "ids": [
+      "a",
+      "b"
+    ],
+    "clicked": "b",
+    "limit": 2
+  },
+  "result": {
+    "ids": [
+      "a"
+    ],
+    "reason": null
+  }
+}
+
+$ node learning/Q05/demo-toggle.mjs 3 a,b,c b
+{
+  "input": {
+    "ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "clicked": "b",
+    "limit": 3
+  },
+  "result": {
+    "ids": [
+      "a",
+      "c"
+    ],
+    "reason": null
+  }
+}
+
+$ node learning/Q05/demo-toggle.mjs 1 '' a
+{
+  "input": {
+    "ids": [],
+    "clicked": "a",
+    "limit": 1
+  },
+  "result": {
+    "ids": [
+      "a"
+    ],
+    "reason": null
+  }
+}

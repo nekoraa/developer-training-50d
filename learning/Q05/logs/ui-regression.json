@@ -1,0 +1,503 @@
+{
+  "checkedAt": "2026-12-13T08:06:07.613Z",
+  "viewportResults": [
+    {
+      "width": 320,
+      "view": "list",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "h1": "工单列表",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 5,
+      "rowButtons": 10,
+      "tabbableRowButtons": 5,
+      "sampleNote": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null
+    },
+    {
+      "width": 320,
+      "view": "form",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "h1": "新建工单",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 0,
+      "rowButtons": 0,
+      "tabbableRowButtons": 0,
+      "sampleNote": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null
+    },
+    {
+      "width": 320,
+      "view": "detail",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "h1": "工单详情",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 0,
+      "rowButtons": 0,
+      "tabbableRowButtons": 0,
+      "sampleNote": "样例数据 · 不连接教学接口，刷新后恢复初始记录。",
+      "titleLength": 60,
+      "titleOverflow": false,
+      "descriptionLength": 54,
+      "descriptionOverflow": false
+    },
+    {
+      "width": 320,
+      "view": "components",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "h1": "控件参考",
+      "minButtonHeight": 44,
+      "radii": [
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 0,
+      "rowButtons": 0,
+      "tabbableRowButtons": 0,
+      "sampleNote": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null
+    },
+    {
+      "width": 390,
+      "view": "list",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "h1": "工单列表",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 5,
+      "rowButtons": 10,
+      "tabbableRowButtons": 5,
+      "sampleNote": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null
+    },
+    {
+      "width": 390,
+      "view": "form",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "h1": "新建工单",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 0,
+      "rowButtons": 0,
+      "tabbableRowButtons": 0,
+      "sampleNote": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null
+    },
+    {
+      "width": 390,
+      "view": "detail",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "h1": "工单详情",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 0,
+      "rowButtons": 0,
+      "tabbableRowButtons": 0,
+      "sampleNote": "样例数据 · 不连接教学接口，刷新后恢复初始记录。",
+      "titleLength": 60,
+      "titleOverflow": false,
+      "descriptionLength": 54,
+      "descriptionOverflow": false
+    },
+    {
+      "width": 390,
+      "view": "components",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "h1": "控件参考",
+      "minButtonHeight": 44,
+      "radii": [
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 0,
+      "rowButtons": 0,
+      "tabbableRowButtons": 0,
+      "sampleNote": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null
+    },
+    {
+      "width": 768,
+      "view": "list",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "h1": "工单列表",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 5,
+      "rowButtons": 10,
+      "tabbableRowButtons": 5,
+      "sampleNote": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null
+    },
+    {
+      "width": 768,
+      "view": "form",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "h1": "新建工单",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 0,
+      "rowButtons": 0,
+      "tabbableRowButtons": 0,
+      "sampleNote": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null
+    },
+    {
+      "width": 768,
+      "view": "detail",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "h1": "工单详情",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 0,
+      "rowButtons": 0,
+      "tabbableRowButtons": 0,
+      "sampleNote": "样例数据 · 不连接教学接口，刷新后恢复初始记录。",
+      "titleLength": 60,
+      "titleOverflow": false,
+      "descriptionLength": 54,
+      "descriptionOverflow": false
+    },
+    {
+      "width": 768,
+      "view": "components",
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "h1": "控件参考",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 0,
+      "rowButtons": 0,
+      "tabbableRowButtons": 0,
+      "sampleNote": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null
+    },
+    {
+      "width": 1440,
+      "view": "list",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "h1": "工单列表",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 5,
+      "rowButtons": 10,
+      "tabbableRowButtons": 5,
+      "sampleNote": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null
+    },
+    {
+      "width": 1440,
+      "view": "form",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "h1": "新建工单",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 0,
+      "rowButtons": 0,
+      "tabbableRowButtons": 0,
+      "sampleNote": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null
+    },
+    {
+      "width": 1440,
+      "view": "detail",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "h1": "工单详情",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 0,
+      "rowButtons": 0,
+      "tabbableRowButtons": 0,
+      "sampleNote": "样例数据 · 不连接教学接口，刷新后恢复初始记录。",
+      "titleLength": 60,
+      "titleOverflow": false,
+      "descriptionLength": 54,
+      "descriptionOverflow": false
+    },
+    {
+      "width": 1440,
+      "view": "components",
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "h1": "控件参考",
+      "minButtonHeight": 44,
+      "radii": [
+        "0px",
+        "8px"
+      ],
+      "smallButtons": [],
+      "rowCount": 0,
+      "rowButtons": 0,
+      "tabbableRowButtons": 0,
+      "sampleNote": null,
+      "titleLength": null,
+      "titleOverflow": null,
+      "descriptionLength": null,
+      "descriptionOverflow": null
+    }
+  ],
+  "directDetail": {
+    "hasSampleText": true,
+    "note": "样例数据 · 不连接教学接口，刷新后恢复初始记录。",
+    "titleLength": 60
+  },
+  "loadFailure": {
+    "text": "工单加载失败 样例数据没有加载成功，请检查后重试。  重试",
+    "actions": [
+      "重试"
+    ],
+    "rows": 0
+  },
+  "loadRecovered": {
+    "heading": "工单列表",
+    "rows": 5
+  },
+  "empty320": {
+    "quickClear": {
+      "top": 194,
+      "bottom": 238,
+      "visible": true
+    },
+    "emptyButtonTop": 795,
+    "viewport": 700
+  },
+  "pagination320": {
+    "footerHeight": 109,
+    "paginationHeight": 44,
+    "buttonRows": 1,
+    "labels": [
+      "上一页",
+      "下一页"
+    ]
+  },
+  "keyboard": {
+    "rowCount": 5,
+    "buttonsPerRow": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "tabbablePerRow": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "sequence": [
+      {
+        "tag": "BUTTON",
+        "text": "＋ 新建工单",
+        "outline": "3px"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "重新加载",
+        "outline": "3px"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "演示请求失败",
+        "outline": "3px"
+      },
+      {
+        "tag": "INPUT",
+        "text": "",
+        "outline": "3px"
+      },
+      {
+        "tag": "SELECT",
+        "text": "全部状态待处理处理中已解决",
+        "outline": "3px"
+      },
+      {
+        "tag": "SELECT",
+        "text": "最近更新编号升序",
+        "outline": "3px"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "登录页面一直转圈无法进入",
+        "outline": "3px"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "账单中的服务数量与后台记录不一致",
+        "outline": "3px"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "修改开票信息后仍显示旧抬头",
+        "outline": "3px"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "批量导出时希望固定字段顺序",
+        "outline": "3px"
+      }
+    ],
+    "keyboardOpen": true
+  },
+  "form": {
+    "formEmpty": {
+      "titleInvalid": "true",
+      "errors": [
+        "请输入标题。",
+        "请输入问题描述。"
+      ],
+      "inField": true
+    },
+    "formTooLong": {
+      "titleError": "标题最多 60 个字符。"
+    },
+    "formFailed": {
+      "url": "http://127.0.0.1:4780/vue.html?view=form",
+      "titleValue": "验收提交失败",
+      "descriptionValue": "检查标题超长时的反馈。",
+      "alert": [
+        "提交失败，请检查网络后重试。已填写的内容仍然保留。"
+      ],
+      "disabled": false
+    },
+    "formBusy": {
+      "ariaBusy": "true",
+      "disabled": true,
+      "text": "处理中"
+    },
+    "formSuccess": {
+      "url": "http://127.0.0.1:4780/vue.html?view=detail&id=TCK-0021",
+      "notice": "工单 TCK-0021 已创建（样例数据，刷新后恢复）。",
+      "title": "验收提交失败"
+    }
+  },
+  "mobileActions": {
+    "barTop": 718,
+    "barBottom": 783,
+    "navTop": 783,
+    "withinViewport": true,
+    "noOverlap": true
+  },
+  "dialog": {
+    "dialogOpen": true,
+    "closed": true,
+    "focusReturned": true
+  },
+  "zoom200": {
+    "width": 720,
+    "list": {
+      "scrollWidth": 720,
+      "innerWidth": 720,
+      "newTicketVisible": true
+    },
+    "form": {
+      "visible": true,
+      "inViewport": true
+    },
+    "detail": {
+      "count": 2,
+      "withinViewport": true
+    }
+  }
+}
