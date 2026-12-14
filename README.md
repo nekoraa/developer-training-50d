@@ -30,6 +30,14 @@ npm run dev
 
 首次执行浏览器检查前运行 `npx playwright install chromium`。运行浏览器检查时请先停止开发服务。
 
+安装依赖：npm ci（PowerShell 遇到脚本签名拦截时用 npm.cmd ci）。
+启动服务：npm run dev。启动成功时会显示：
+        静态练习：http://127.0.0.1:4780/   Vue练习：http://127.0.0.1:4780/vue.html
+        教学API：http://127.0.0.1:4781/api/training/health
+        仅回环训练；无真实登录认证，不用于生产。
+    其中Vue 工作台 http://127.0.0.1:4780/vue.html；API 状态检查 http://127.0.0.1:4781/api/training/health。
+终止操作：Ctrl键+C停止相关的进程。
+
 ## 参考资料
 
 - [训练与验收要求](course/规范/训练方式.md)
